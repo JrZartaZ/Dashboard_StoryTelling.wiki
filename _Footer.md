@@ -13,4 +13,6 @@ https://lookerstudio.google.com/reporting/13280274-40b9-494e-a3ef-a91ebae9eef8
 # Revisar Documentación 🥵🥹🤖
 https://github.com/JrZartaZ/Dashboard_StoryTelling/blob/main/documentacion.md
 
-### Nota: Es importante tener en cuenta que se realiza un análisis cuidadoso de la información bruta, esto para entender como está el reporte de los datos, lo que se puede definir inicialmente, es que la estructura de la encuesta se va a prestar para demasiados inconvenientes en el futuro, ya que muchas de las preguntas no tienen una estandarización clara que permita, dar valores únicos y al mismo tiempo resultados solidos, es por esto que como primera recomendación, se debería manejar la estandarización de todas las preguntas, y clarificar como deben entrar los valores numéricos, en miles, en unidades y demás.
+# **Fuente de la TRM:** [Banco de la República](https://www.banrep.gov.co/es/trm)
+
+#### Nota: Es importante tener en cuenta que se realiza un análisis cuidadoso de la información bruta, esto para entender como está el reporte de los datos, lo que se puede definir inicialmente, es que la estructura de la encuesta se va a prestar para demasiados inconvenientes en el futuro, ya que muchas de las preguntas no tienen una estandarización clara que permita, dar valores únicos y al mismo tiempo resultados solidos, es por esto que como primera recomendación, se debería manejar la estandarización de todas las preguntas, y clarificar como deben entrar los valores numéricos, en miles, en unidades y demás.
